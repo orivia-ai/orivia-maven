@@ -1,0 +1,76 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "ai.orivia",
+    "module": "monetization-unity-bridge",
+    "version": "1.20.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "monetization-unity-bridge-1.20.0.aar",
+          "url": "monetization-unity-bridge-1.20.0.aar",
+          "size": 17106,
+          "sha512": "276d96a993328c321fedf697011cf8dc03db534428f59463b3be64a62ce729ed0c71519f87f6e84f6ec921ed73ddd00e334897428ebbeab922730a126545de12",
+          "sha256": "5a90cc8571f54841b03defdf7fabb358e0d215aa03323d9a33daec54c4f0c409",
+          "sha1": "7637826b4133542ea44689af6c7b1216084d47cf",
+          "md5": "f27135ba0bf0e70d39056f4cb5018219"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "monetization-unity-bridge-1.20.0.aar",
+          "url": "monetization-unity-bridge-1.20.0.aar",
+          "size": 17106,
+          "sha512": "276d96a993328c321fedf697011cf8dc03db534428f59463b3be64a62ce729ed0c71519f87f6e84f6ec921ed73ddd00e334897428ebbeab922730a126545de12",
+          "sha256": "5a90cc8571f54841b03defdf7fabb358e0d215aa03323d9a33daec54c4f0c409",
+          "sha1": "7637826b4133542ea44689af6c7b1216084d47cf",
+          "md5": "f27135ba0bf0e70d39056f4cb5018219"
+        }
+      ]
+    }
+  ]
+}
