@@ -1,0 +1,104 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "ai.orivia",
+    "module": "mediation-max",
+    "version": "1.21.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "ai.orivia",
+          "module": "monetization",
+          "version": {
+            "requires": "1.21.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mediation-max-1.21.0.aar",
+          "url": "mediation-max-1.21.0.aar",
+          "size": 142519,
+          "sha512": "f67f7772c2ee1c938f11c93927ec491dedc9d367635f7f694c01153cce96c9d5ed5d0d5f2c577d1d4dd2369990d7962c8e1842ed7df142ccd93ebea2387a5eed",
+          "sha256": "659c7de4f3f01e2265ef171a9665cffd4ce03849c4ceabc29e084cfb99a58949",
+          "sha1": "d4f4db9757b4e89685b6160e2647f288869357d7",
+          "md5": "25c8d7e2ee844b59a2e9aeb4793f833a"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "ai.orivia",
+          "module": "monetization",
+          "version": {
+            "requires": "1.21.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mediation-max-1.21.0.aar",
+          "url": "mediation-max-1.21.0.aar",
+          "size": 142519,
+          "sha512": "f67f7772c2ee1c938f11c93927ec491dedc9d367635f7f694c01153cce96c9d5ed5d0d5f2c577d1d4dd2369990d7962c8e1842ed7df142ccd93ebea2387a5eed",
+          "sha256": "659c7de4f3f01e2265ef171a9665cffd4ce03849c4ceabc29e084cfb99a58949",
+          "sha1": "d4f4db9757b4e89685b6160e2647f288869357d7",
+          "md5": "25c8d7e2ee844b59a2e9aeb4793f833a"
+        }
+      ]
+    }
+  ]
+}
